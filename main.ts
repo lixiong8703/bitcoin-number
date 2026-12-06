@@ -19,7 +19,7 @@
 // - Background figures, all from public sources checked 2026-12-06 ~10:00 WIB:
 //   31% crash in 57 hours (Global Eye 24); 2 Dec 2026 NSA / White House
 //   cryptography statement as trigger (COINOTAG); US spot BTC ETF net
-//   outflows $535.7M (Corgano daily prices, 6 Dec 2026); $3.65B liquidated in
+//   outflows $535.7M (Farside Investors, Dec 4 data); $3.65B liquidated in
 //   24h on 4 Dec (Global Eye 24); strongest support $40,940, nearest
 //   resistance $45,884 (COINOTAG composite); Deribit ~3,600 BTC of options
 //   paying off below $40,000 (CoinDesk); Fear & Greed index 2, lowest ever

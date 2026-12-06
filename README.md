@@ -1,8 +1,8 @@
 # Call the Bitcoin number
 
-[![bounty](https://img.shields.io/badge/bounty-u--clever--harbor--75-blue)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![rank](https://img.shields.io/badge/rank-8_places-orange)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![bounty](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2.svg)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![rank](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/lixiong8703/bitcoin-number/rank.svg)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![reward](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/lixiong8703/bitcoin-number/reward.svg)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
 
 One Bitcoin price call for [Call the Bitcoin number](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2) ($2 pool, 8 paid places, deadline 2026-12-06 20:45 WIB): a definite price number for **00:00 UTC on 8 December 2026** plus one sentence of reasoning. Whether the number turns out right is never scored — the reasoning is.
 
